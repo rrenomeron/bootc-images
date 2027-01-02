@@ -13,7 +13,7 @@ modules:
 
   - type: systemd
     system:
-      disable:
+      disabled:
       # Disable VPNs we don't use
       - tailscaled
       # Disable the abomination known as rootful Docker
